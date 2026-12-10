@@ -1,0 +1,19 @@
+# Nine sticks, no frame, fitted key, as c9_worlds-1, and then a second, third and fourth
+# hidden key is looked for (doors: fit-keys): another stick rounded only where its turn
+# needs, square-ended, nothing round showing at home. A further key counts only if the
+# toy then opens and needs every key, or gains a world that holds something new.
+# Run with: python ml/scripts/run_search.py ml/configs/search_c9_keys_1.yaml
+name: c9_keys-1
+layout: C9
+hours: 3
+workers: 10
+round_seconds: 300
+budget: 1500
+empty_share: 0.2
+seed: 1
+doors: fit-keys
+seed_from:
+  - ml/results/search/c9_worlds-1.json
+  - ml/results/search/c9_kit-2.json
+  - ml/results/search/c9-sym5.json
+  - ml/results/search/c9_outer-4-as-c9.json

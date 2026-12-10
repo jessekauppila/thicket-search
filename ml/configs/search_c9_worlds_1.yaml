@@ -1,0 +1,17 @@
+# Nine sticks, no frame, fitted key, as c9-sym5, with two things newly scored: a third
+# and a fourth world that each hold something new (the key turning again, somewhere
+# else), and a refrain in the route by hand. Niches are split by both.
+# Run with: python ml/scripts/run_search.py ml/configs/search_c9_worlds_1.yaml
+name: c9_worlds-1
+layout: C9
+hours: 3
+workers: 10
+round_seconds: 300
+budget: 1500
+empty_share: 0.2
+seed: 1
+doors: fit
+seed_from:
+  - ml/results/search/c9_kit-2.json
+  - ml/results/search/c9-sym5.json
+  - ml/results/search/c9_outer-4-as-c9.json

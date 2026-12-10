@@ -1,0 +1,13 @@
+# Designs that hold themselves in an open-ended frame, scored for a hidden door.
+# Run with: python ml/scripts/run_search.py ml/configs/search_fw6_t2_open_doors.yaml
+name: fw6_t2_open-doors1
+layout: FW6-t2-open
+hours: 4
+workers: 8
+round_seconds: 300
+budget: 1500
+empty_share: 0.4
+seed: 1
+doors: true
+seed_from:
+  - ml/results/search/fw6_t2-run1.json

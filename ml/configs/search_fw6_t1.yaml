@@ -1,0 +1,9 @@
+# Best-of-each-niche search. Run with: python ml/scripts/run_search.py ml/configs/search_fw6_t1.yaml
+name: fw6_t1-run1
+layout: FW6-t1
+hours: 5
+workers: 4
+round_seconds: 300
+budget: 1500
+empty_share: 0.4
+seed: 1

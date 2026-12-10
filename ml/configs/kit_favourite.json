@@ -1,0 +1,19 @@
+{
+  "note": "The nine sticks of the favourite twist portal (c9_outer-4 #1, toy t505a94eedc10974da11a), spelled as identity.stick_spelling writes them, with how many of each are owned. toys: what the kit already builds, as search.route_shape of the route by hand and what the turn does.",
+  "sticks": {
+    "FFF15FFF": 3,
+    "FFF1DFFF": 2,
+    "F151117F": 2,
+    "F115331F": 1
+  },
+  "keys": {
+    "FFF1DFFF-R45": 1
+  },
+  "toys": [
+    {
+      "toy": "t505a94eedc10974da11a",
+      "route": "0a 1a 2b 3b 3c 4c",
+      "outcome": "second"
+    }
+  ]
+}

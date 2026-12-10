@@ -1,0 +1,26 @@
+name: Report a print
+description: You printed a toy. Say what happened
+labels: [print]
+body:
+  - type: input
+    id: toy
+    attributes:
+      label: The toy
+      description: Its address on the site, or its ID
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer and material
+  - type: input
+    id: size
+    attributes:
+      label: Size of one cell, and any gap you left between sticks
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened
+      description: Did it go together, did it hold, was anything too tight or loose, did a stick break, could the key turn
+    validations:
+      required: true

@@ -1,0 +1,9 @@
+# Best-of-each-niche search. Run with: python ml/scripts/run_search.py ml/configs/search_c6.yaml
+name: c6-run1
+layout: C6
+hours: 5
+workers: 4
+round_seconds: 300
+budget: 1500
+empty_share: 0.15
+seed: 1

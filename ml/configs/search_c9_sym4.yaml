@@ -1,0 +1,15 @@
+# Nine sticks, no frame, fitted key. Scores what the hands do (a door reached one stick
+# at a time, rhythm in the route), a round part hidden at home, the key as its own
+# colour, more colours up to six, near symmetry, and a place for a magnet to click at home.
+# Run with: python ml/scripts/run_search.py ml/configs/search_c9_sym4.yaml
+name: c9-sym4
+layout: C9
+hours: 3
+workers: 10
+round_seconds: 300
+budget: 1500
+empty_share: 0.2
+seed: 1
+doors: fit
+seed_from:
+  - ml/results/search/c9-sym3.json

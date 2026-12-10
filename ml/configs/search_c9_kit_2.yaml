@@ -1,0 +1,19 @@
+# Nine sticks, no frame, fitted key, as c9-sym5, but scored for building from sticks
+# already owned: the nine sticks of the favourite. Each owned stick a design uses adds
+# to its score, and designs are kept apart by how many new sticks they would take.
+# c9_kit-1 never held the favourite: its run is in another layout's genomes. Here it is
+# seeded from the same designs rewritten for this layout, so the search starts at no new sticks.
+# Run with: python ml/scripts/run_search.py ml/configs/search_c9_kit_2.yaml
+name: c9_kit-2
+layout: C9
+hours: 3
+workers: 10
+round_seconds: 300
+budget: 1500
+empty_share: 0.2
+seed: 1
+doors: fit
+kit: ml/configs/kit_favourite.json
+seed_from:
+  - ml/results/search/c9_kit-1.json
+  - ml/results/search/c9_outer-4-as-c9.json

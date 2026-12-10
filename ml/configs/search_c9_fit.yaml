@@ -1,0 +1,13 @@
+# Sticks with no frame; the key is rounded only where its door needs it.
+# Run with: python ml/scripts/run_search.py ml/configs/search_c9_fit.yaml
+name: c9-fit1
+layout: C9
+hours: 3
+workers: 10
+round_seconds: 300
+budget: 1500
+empty_share: 0.2
+seed: 1
+doors: fit
+seed_from:
+  - ml/results/search/c9-doors1.json

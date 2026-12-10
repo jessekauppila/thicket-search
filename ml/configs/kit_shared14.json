@@ -1,0 +1,82 @@
+{
+  "note": "Fourteen sticks chosen greedily from the rule-meeting designs of c9-sym5, c9_kit-1 and c9_kit-2 (30 positions or more, turn opens or leads to a second world) to build the most toys that play differently. Spellings as identity.stick_spelling writes them.",
+  "sticks": {
+    "F111111F": 1,
+    "F111113F": 1,
+    "F172317F": 1,
+    "F1D1574F": 1,
+    "F1D54F4F": 1,
+    "F1F2317F": 1,
+    "F715447F": 1,
+    "FFF13FFF": 5
+  },
+  "keys": {
+    "FFF13FFF-R45": 1,
+    "FFF17FFF-R45": 1
+  },
+  "toys": [
+    {
+      "toy": "t78af5716cf5ad034d165",
+      "source": "c9_kit-2",
+      "index": 854,
+      "route": "0a 1a 2a 3a 4a 5a 0a 1a 2a 1b 6b 7b",
+      "outcome": "opens"
+    },
+    {
+      "toy": "t275c22066b5b2241fc69",
+      "source": "c9_kit-2",
+      "index": 653,
+      "route": "0a 1a 2a 3a 4a 5a 0a 1a 2a 1b 6b 7b",
+      "outcome": "opens"
+    },
+    {
+      "toy": "t8b34ae3513daf2593d19",
+      "source": "c9_kit-2",
+      "index": 404,
+      "route": "0a 1a 2a 3a 4a 5a 0a 1a 2a 3b 2b",
+      "outcome": "second"
+    },
+    {
+      "toy": "td100ada01b743cf65749",
+      "source": "c9-sym5",
+      "index": 266,
+      "route": "0a 1a 2a 3a 4a 5a 0a 1a 2a 3b 2b",
+      "outcome": "second"
+    },
+    {
+      "toy": "tb1a598d395a1c4a6ecc5",
+      "source": "c9_kit-2",
+      "index": 504,
+      "route": "0a 1a 2a 1b 3b 4b 3c 5c",
+      "outcome": "second"
+    },
+    {
+      "toy": "teb25de02aaea9500df25",
+      "source": "c9_kit-2",
+      "index": 1220,
+      "route": "0a 1a 2a 1b 3b 4b 3c 5c",
+      "outcome": "opens"
+    },
+    {
+      "toy": "t6f97fd0faa64418332ec",
+      "source": "c9_kit-2",
+      "index": 678,
+      "route": "0a 1a 2a 1b 3b 4b 3c 5c",
+      "outcome": "second"
+    },
+    {
+      "toy": "t594d4dd457f7f9d5b9a7",
+      "source": "c9_kit-2",
+      "index": 1075,
+      "route": "0a 1a 2a 1b 3b 4b 3c 5c",
+      "outcome": "opens"
+    },
+    {
+      "toy": "t39ec83e3e0054c03d259",
+      "source": "c9-sym5",
+      "index": 1355,
+      "route": "0a 1a",
+      "outcome": "second"
+    }
+  ]
+}

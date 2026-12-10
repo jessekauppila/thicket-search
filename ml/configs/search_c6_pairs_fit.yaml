@@ -1,0 +1,11 @@
+# Sticks with no frame; the key is rounded only where its door needs it.
+# Run with: python ml/scripts/run_search.py ml/configs/search_c6_pairs_fit.yaml
+name: c6_pairs-fit1
+layout: C6-pairs
+hours: 3
+workers: 10
+round_seconds: 300
+budget: 1500
+empty_share: 0.15
+seed: 1
+doors: fit
