@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thicket-search"
+version = "0.2.0"
+description = "Search and exact checking for captive burr toys"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6"]
+
+[project.urls]
+Homepage = "https://github.com/jessekauppila/thicket-search"
+
+[tool.setuptools]
+package-dir = { "" = "ml" }
+packages = ["thicket"]
