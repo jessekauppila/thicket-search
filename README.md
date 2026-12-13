@@ -46,6 +46,15 @@ Then open a pull request that adds that one file. See `CONTRIBUTING.md`.
     contributions/                 results sent in by other people
     docs/research/                 data from the first prototype, kept because the tests read it
 
+## Use it from other code
+
+The package installs straight from this repository, and needs nothing beyond PyYAML:
+
+    pip install "thicket-search @ git+https://github.com/jessekauppila/thicket-search"
+
+Then `from thicket import search, evaluator` and so on. `python -m thicket.run <config>` runs a search
+from whatever folder holds the configs.
+
 ## Checked against BurrTools
 
 BurrTools is the standard program for burr puzzles. It was run as a separate program on our own designs and

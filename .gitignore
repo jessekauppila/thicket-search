@@ -5,3 +5,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 ml/artifacts/
+build/
+*.egg-info/
